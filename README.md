@@ -602,6 +602,44 @@ location. All other motors, including stepper motors, do not know where they are
    time drilling holes in popsickle sticks. Hopefully you'll do better than
    me.
 
+### Is your servo motor strong enough?
+
+1. The strength of a servo motor (its *torque*) is given in kg cm. A servo
+   with 10 kg cm can just lift 1 kg at the end of a 10 cm arm, or 500 g at the
+   end of a 20 cm arm. Twice the length means half the weight.
+
+1. The arm itself has weight too, and it acts at the middle of the arm. For
+   example, an arm for your robot that is 30 cm long and weighs 100 g, with a
+   50 g hand at the end:
+
+   100 g x 15 cm + 50 g x 30 cm = 3000 g cm = **3 kg cm**
+
+   This is when the arm points straight out to the side, which is the hardest
+   position. When it hangs straight down the servo has nothing to lift.
+
+1. The number in the store is the point where the servo *stalls*: it can not
+   move any more, it draws the most current, and it gets hot. Plan to use half
+   of it or less. The arm above needs a servo of about 6 kg cm.
+
+1. Many servos lift less than the store says, and there are many copies. These
+   are results that people published:
+
+   | Servo | Store says | Tests measured |
+   |---|---|---|
+   | SG90 (small, blue) | 1.8 kg cm | 0.8 and 1.7 kg cm at 5 V |
+   | MG90S (small, metal gears) | 1.8 kg cm | 1.2 and 1.7 kg cm at 5 V. Of 20 copies from one store, two thirds lifted 0.5 kg cm and the others less |
+   | MG995, same type as the MG996R | 11 kg cm | 8.3, 9.8, and 10.1 kg cm at 6 V |
+
+   [This table](https://abdumutalipabay0.github.io/itwalks/servos.html) has 69
+   servos and says where each number comes from.
+
+1. Test your own servo before you build the whole arm. Clamp it to a table,
+   screw a light stick to it, hang a water bottle from the stick 10 cm from the
+   shaft, and add water until the servo can not lift it past level any more. If
+   the last bottle it lifted weighs 620 g with its water, your servo has 6.2 kg
+   cm. Give the servo its own power supply, and stop if it is stuck for more
+   than two seconds.
+
 ### Servo Pan and Tilt mechanisms
 
 Also known as *gimbals* or *two degrees of freedom mechanisms*, *pan-and-tilt
