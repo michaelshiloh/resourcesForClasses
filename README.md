@@ -1254,6 +1254,10 @@ acrylic](https://makezine.com/2015/10/29/skill-builder-acrylic/)
 1. [Onshape](https://onshape.com)
 1. [Traceparts](https://info.traceparts.com/use-and-manage-3d-cad-models/download-free-cad-models/)
 1. [Grabcad](https://grabcad.com/library)
+1. [Robot 3D models](https://globalrobotindex.com/en/3d-models?utm_source=nyuad-resources&utm_medium=referral&utm_campaign=robot_resources&utm_content=free_cad)
+Robot arms, hands, legs and wheeled robots to rotate in the browser. Some can also be taken apart
+or have their joints moved, and about 300 can be downloaded as GLB files (meshes, for
+Blender or three.js, not editable CAD). Check the license shown with each model.
 
 
 ## CAD Resources
